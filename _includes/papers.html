@@ -1,0 +1,45 @@
+<section id="research">
+  <div class="heading">
+    {% if page.url == '/' %}<h2>Publications</h2>{% else %}<h1>Publications</h1>{% endif %}
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+  </div>
+  <div class="legend"><b>+</b> Equal contribution <b>∗</b> Corresponding author</div>
+  <div id="filters" hidden>
+    <button data-kind="All" aria-pressed="true">All <small>{{ site.data.papers | size }}</small></button>
+    <button data-kind="Journal" aria-pressed="false">Journal <small>{{ site.data.papers | where: "kind", "Journal" | size }}</small></button>
+    <button data-kind="Conference" aria-pressed="false">Conference <small>{{ site.data.papers | where: "kind", "Conference" | size }}</small></button>
+  </div>
+  {% for paper in site.data.papers %}
+  <article data-kind="{{ paper.kind }}">
+    <div class="preview">
+      <svg viewBox="0 0 200 124" aria-hidden="true">
+        <path d="M42 85 100 29 158 85Z" stroke="currentColor" stroke-dasharray="3 3" fill="none"/>
+        <circle cx="100" cy="52" r="39" fill="currentColor" opacity=".07"/>
+        <g fill="#fff" stroke="currentColor">
+          <rect x="62" y="14" width="76" height="30" rx="8"/>
+          <rect x="6" y="71" width="72" height="30" rx="8"/>
+          <rect x="122" y="71" width="72" height="30" rx="8"/>
+        </g>
+        <g fill="currentColor" text-anchor="middle" font-size="12" font-weight="600">
+          <text x="42" y="90">{{ paper.labels[0] }}</text>
+          <text x="100" y="33">{{ paper.labels[1] }}</text>
+          <text x="158" y="90">{{ paper.labels[2] }}</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a> <span class="venue" title="{{ paper.venue | escape }}">{{ paper.tag | escape }} {{ paper.year }}</span></h3>
+      <div class="authors">{{ paper.authors | escape | replace: 'Yuxian Li', '<strong>Yuxian Li</strong>' }}</div>
+      <div class="resources">
+        <a href="{{ paper.url | escape }}">{{ paper.link }} ↗</a>
+        {% if paper.ccf %}<span>CCF {{ paper.ccf }}</span>{% endif %}
+        {% if paper.core %}<span>CORE {{ paper.core }}</span>{% endif %}
+      </div>
+      <p>{{ paper.description }}</p>
+      <details><summary>Venue &amp; citation</summary>{{ paper.authors | remove: '⁺' | remove: '*' | escape }}. “{{ paper.title | escape }}” <em>{{ paper.venue | escape }}</em>, {{ paper.year }}.</details>
+    </div>
+  </article>
+  {% endfor %}
+  <small>Venue rankings from <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/">CCF</a> and <a href="https://portal.core.edu.au/conf-ranks/">ICORE 2026</a> (conferences only). Only verified ranks are shown.</small>
+  {% if page.url == '/' %}<p><a href="{{ site.baseurl }}/publications/">Publications page ↗</a></p>{% endif %}
+</section>

@@ -1,48 +1,26 @@
-- date: "Dec 2026"
-  title: "Balancing Privacy and Regulation in Private Smart Contracts via TEEs"
-  venue: "Published in IEEE Transactions on Services Computing"
-  tag: TSC
+- date: Dec 2026
   summary: Our work on privacy and regulation in smart contracts appeared in
-- date: "Jun 2026"
-  title: "MISC: Flexible Data Management for Private Smart Contract"
-  url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11553458"
-  venue: "Published in IEEE Transactions on Dependable and Secure Computing"
-  tag: TDSC
+  tag: TSC
+- date: Jun 2026
   summary: Our paper on MISC appeared in
-- date: "May 2026"
-  title: "Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design."
-  venue: "Presented at ACISP 2026"
-  tag: ACISP
+  tag: TDSC
+- date: May 2026
   summary: We presented our study of cloud storage security at
-- date: "Jun 2025"
-  title: "An Efficient Security-Enhanced Accountable Access Control for Named Data Networking"
-  url: "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=11487&context=sis_research"
-  venue: "Presented at ESORICS 2025"
-  tag: ESORICS
+  tag: ACISP
+- date: Jun 2025
   summary: We presented our work on accountable access control at
-- date: "Apr 2025"
-  title: "IvyAPC: Auditable Generalized Payment Channels"
-  url: "https://fc25.ifca.ai/preproceedings/277.pdf"
-  venue: "Presented at Financial Cryptography and Data Security 2025"
-  tag: FC
+  tag: ESORICS
+- date: Apr 2025
   summary: We presented IvyAPC at
-- date: "Apr 2025"
-  title: "I launched my academic homepage."
-- date: "Jan 2025"
-  title: "AuditPCH: Auditable Payment Channel Hub With Privacy Protection"
-  url: "https://ieeexplore.ieee.org/abstract/document/10793449/"
-  venue: "Published in IEEE Transactions on Information Forensics and Security"
-  tag: TIFS
+  tag: FC
+- date: Apr 2025
+  title: I launched my academic homepage.
+- date: Jan 2025
   summary: Our paper on AuditPCH appeared in
-- date: "Oct 2023"
-  title: "PRI: PCH-based privacy-preserving with reusability and interoperability for enhancing blockchain scalability"
-  url: "https://www.sciencedirect.com/science/article/abs/pii/S0743731523000916"
-  venue: "Published in Journal of Parallel and Distributed Computing"
-  tag: JPDC
+  tag: TIFS
+- date: Oct 2023
   summary: Our paper on PRI appeared in
-- date: "Nov 2022"
-  title: "ZeroCross: A sidechain-based privacy-preserving Cross-chain solution for Monero"
-  url: "https://www.sciencedirect.com/science/article/abs/pii/S0743731522001733"
-  venue: "Published in Journal of Parallel and Distributed Computing"
   tag: JPDC
+- date: Nov 2022
   summary: Our paper on ZeroCross appeared in
+  tag: JPDC

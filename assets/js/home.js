@@ -27,28 +27,30 @@
     expand.textContent = all ? 'Show less' : 'All news';
     expand.setAttribute('aria-expanded', all);
   }
-  expand.hidden = false;
-  expand.onclick = () => showNews(expand.getAttribute('aria-expanded') !== 'true');
-  showNews(false);
+  if (expand) {
+    expand.hidden = false;
+    expand.onclick = () => showNews(expand.getAttribute('aria-expanded') !== 'true');
+    showNews(false);
+  }
 
   const filters = select('#filters');
-  filters.hidden = false;
-  filters.querySelectorAll('button').forEach(button => {
+  if (filters) filters.hidden = false;
+  filters?.querySelectorAll('button').forEach(button => {
     button.onclick = () => {
       filters.querySelector('[aria-pressed=true]').setAttribute('aria-pressed', false);
       button.setAttribute('aria-pressed', true);
       document.querySelectorAll('article').forEach(paper => {
-        paper.hidden = button.textContent !== 'All' && paper.dataset.kind !== button.textContent;
+        paper.hidden = button.dataset.kind !== 'All' && paper.dataset.kind !== button.dataset.kind;
       });
     };
   });
 
   const sections = Array.from(document.querySelectorAll('main section'));
-  const links = document.querySelectorAll('nav a[href^="#"]');
+  const links = document.querySelectorAll('nav a');
   function onScroll() {
     const active = sections.filter(section => section.getBoundingClientRect().top <= 115).pop() || sections[0];
     links.forEach(link => {
-      if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'location');
+      if (link.hash ? link.hash === '#' + active?.id : link.pathname === location.pathname) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
   }
@@ -126,7 +128,7 @@
 
   function resize() {
     width = root.clientWidth;
-    const mobile = width <= 720;
+    const mobile = width <= 720 && !!select('aside');
     height = mobile ? 204 : innerHeight;
     margin = select(mobile ? 'aside' : 'main').getBoundingClientRect().left;
     const scale = Math.min(2, devicePixelRatio);

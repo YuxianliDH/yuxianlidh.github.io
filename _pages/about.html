@@ -46,27 +46,6 @@ redirect_from:
   </ol>
 </section>
 
-<section id="research">
-  <div class="heading">
-    <h2>Publications</h2>
-    <a href="{{ site.baseurl }}/publications/">Full list ↗</a>
-  </div>
-  <div id="filters" hidden>
-    <button aria-pressed="true">All</button>
-    <button aria-pressed="false">Journal</button>
-    <button aria-pressed="false">Conference</button>
-  </div>
-  {% for item in site.data.news %}
-  {% if item.venue %}
-  <article data-kind="{% if item.venue contains 'Presented' %}Conference{% else %}Journal{% endif %}">
-    <span>{{ item.tag }}</span>
-    <div>
-      <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
-      <small>{{ item.venue }} · {{ item.date }}</small>
-    </div>
-  </article>
-  {% endif %}
-  {% endfor %}
-</section>
+{% include papers.html %}
 
 <blockquote lang="fr">Le vent se lève !… Il faut tenter de vivre ! <cite>— Paul Valéry</cite></blockquote>

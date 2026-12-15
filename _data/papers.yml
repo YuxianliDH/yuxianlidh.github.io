@@ -1,0 +1,143 @@
+- title: Balancing Privacy and Regulation in Private Smart Contracts via TEEs
+  venue: IEEE Transactions on Services Computing
+  tag: TSC
+  url: https://doi.org/10.1109/TSC.2026.3753993
+  ccf: A
+  kind: Journal
+  year: '2026'
+  authors: Yuxian Li, Haoxin Tu, Xiaoguo Li, Guomin Yang, Jiahe Wu, Jianfei Sun, Robert H. Deng
+  labels:
+  - Contract
+  - TEE
+  - Audit
+  description: Trusted execution environments help reconcile private contract execution with regulatory oversight.
+  link: Paper
+- title: 'MISC: Flexible Data Management for Private Smart Contract'
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11553458
+  venue: IEEE Transactions on Dependable and Secure Computing
+  tag: TDSC
+  ccf: A
+  kind: Journal
+  year: '2026'
+  authors: Yuxian Li, Xiaoguo Li, Guomin Yang, Haoxin Tu, Jianfei Sun, Robert H. Deng
+  labels:
+  - Data
+  - MISC
+  - Contract
+  description: MISC explores flexible data management for private smart contracts.
+  link: Paper
+- tag: S&P
+  title: 'COTTONTAIL: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation'
+  venue: IEEE Symposium on Security and Privacy
+  url: https://mboehme.github.io/paper/SP26-cottontail.pdf
+  ccf: A
+  core: A*
+  kind: Conference
+  year: '2026'
+  authors: Haoxin Tu, Seongmin Lee, Yuxian Li, Peng Chen, Lingxiao Jiang, Marcel Böhme
+  labels:
+  - LLM
+  - Paths
+  - Tests
+  description: COTTONTAIL combines language models and concolic execution to generate highly structured test inputs.
+  link: PDF
+- title: 'Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design.'
+  venue: Australasian Conference on Information Security and Privacy
+  tag: ACISP
+  url: https://dblp.dagstuhl.de/rec/conf/acisp/WuLYLYXD26.html
+  ccf: C
+  core: Australasian B
+  kind: Conference
+  year: '2026'
+  authors: Pengfei Wu⁺, Yuxian Li⁺, Lisha Yao, Xiaoguo Li, Guomin Yang, Tao Xiang, Robert H. Deng
+  labels:
+  - Client
+  - Cloud
+  - Storage
+  description: A case study of cloud storage security informs a universally composable design.
+  link: DBLP
+- title: An Efficient Security-Enhanced Accountable Access Control for Named Data Networking
+  url: https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=11487&context=sis_research
+  venue: European Symposium on Research in Computer Security
+  tag: ESORICS
+  ccf: B
+  core: A
+  kind: Conference
+  year: '2025'
+  authors: Jianfei Sun, Yuxian Li*, Xuehuan Yang, Guomin Yang, Robert H. Deng
+  labels:
+  - Name
+  - Policy
+  - Content
+  description: This study examines how to enforce access policies and accountability in named data networking.
+  link: Paper
+- title: 'IvyAPC: Auditable Generalized Payment Channels'
+  url: https://fc25.ifca.ai/preproceedings/277.pdf
+  venue: Financial Cryptography and Data Security
+  tag: FC
+  ccf: C
+  core: A
+  kind: Conference
+  year: '2025'
+  authors: Ming Li, Yuxian Li*, Jian Weng, Yingjiu Li, Jiasi Weng, Junzuo Lai, Robert H. Deng
+  labels:
+  - Channel
+  - Audit
+  - Payment
+  description: IvyAPC brings auditability to generalized payment channels.
+  link: PDF
+- title: 'AuditPCH: Auditable Payment Channel Hub With Privacy Protection'
+  url: https://ieeexplore.ieee.org/abstract/document/10793449/
+  venue: IEEE Transactions on Information Forensics and Security
+  tag: TIFS
+  ccf: A
+  kind: Journal
+  year: '2025'
+  authors: Yuxian Li, Jian Weng, Junzuo Lai, Yingjiu Li, Jianfei Sun, Jiahe Wu, Ming Li, Pengfei Wu, Robert H. Deng
+  labels:
+  - User
+  - Hub
+  - Audit
+  description: AuditPCH explores how payment channel hubs can support audits while protecting user privacy.
+  link: Paper
+- title: 'PRI: PCH-based privacy-preserving with reusability and interoperability for enhancing blockchain scalability'
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0743731523000916
+  venue: Journal of Parallel and Distributed Computing
+  tag: JPDC
+  ccf: B
+  kind: Journal
+  year: '2023'
+  authors: Yuxian Li, Jian Weng, Wei Wu, Ming Li, Yingjiu Li, Haoxin Tu, Yongdong Wu, Robert H. Deng
+  labels:
+  - Channel
+  - Hub
+  - Reuse
+  description: PRI studies how payment channel hubs can support reuse and interoperability while preserving privacy.
+  link: Paper
+- title: 'ZeroCross: A sidechain-based privacy-preserving Cross-chain solution for Monero'
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0743731522001733
+  venue: Journal of Parallel and Distributed Computing
+  tag: JPDC
+  ccf: B
+  kind: Journal
+  year: '2022'
+  authors: Yuxian Li, Jian Weng, Ming Li, Wei Wu, Jiasi Weng, Jia-Nan Liu, Shun Hu
+  labels:
+  - Monero
+  - Sidechain
+  - Chain
+  description: ZeroCross uses a sidechain to support private cross-chain transactions for Monero.
+  link: Paper
+- tag: TVT
+  title: Decentralized Anonymous Authentication With Fair Billing for Space-Ground Integrated Networks
+  venue: IEEE Transactions on Vehicular Technology
+  url: https://doi.org/10.1109/TVT.2021.3091775
+  kind: Journal
+  year: '2021'
+  authors: Xiang Liu, Anjia Yang, Cheng Huang, Yuxian Li, Tao Li, Ming Li
+  labels:
+  - Satellite
+  - Identity
+  - Billing
+  description: This work pairs anonymous authentication with fair billing across space and ground networks.
+  link: Paper
