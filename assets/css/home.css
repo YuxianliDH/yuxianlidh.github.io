@@ -144,6 +144,11 @@ footer span { margin-right: auto; }
 .cv, #research { padding-bottom: 32px; }
 .cv h2 { margin-top: 26px; font-size: 22px; }
 .cv .heading h2 { margin: 0; }
+.cv .experience li { grid-template-columns: 165px 1fr; padding: 16px 0; }
+.experience p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) {
+  .cv .experience li { grid-template-columns: 1fr; gap: 4px; }
+}
 .cv iframe { width: 100%; height: 86vh; border: 1px solid var(--line); border-radius: 18px; }
 .heading { gap: 10px; flex-wrap: wrap; }
 .cv .heading h1 { font-size: clamp(29px, 5vw, 38px); }
