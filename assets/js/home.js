@@ -33,6 +33,23 @@
     showNews(false);
   }
 
+  const viewer = select('#figure-view');
+  if (viewer?.showModal) {
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+    document.querySelectorAll('.preview').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const image = viewer.querySelector('img');
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        viewer.showModal();
+      });
+    });
+  }
+
   const filters = select('#filters');
   if (filters) filters.hidden = false;
   filters?.querySelectorAll('button').forEach(button => {

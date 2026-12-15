@@ -6,10 +6,10 @@
   kind: Journal
   year: '2026'
   authors: Yuxian Li, Haoxin Tu, Xiaoguo Li, Guomin Yang, Jiahe Wu, Jianfei Sun, Robert H. Deng
-  labels:
-  - Contract
-  - TEE
-  - Audit
+  figure: pasc.png
+  width: 784
+  height: 568
+  figure_number: 3
   description: Trusted execution environments help reconcile private contract execution with regulatory oversight.
 - title: 'MISC: Flexible Data Management for Private Smart Contract'
   url: https://ieeexplore.ieee.org/document/11553458/
@@ -19,10 +19,10 @@
   kind: Journal
   year: '2026'
   authors: Yuxian Li, Xiaoguo Li, Guomin Yang, Haoxin Tu, Jianfei Sun, Robert H. Deng
-  labels:
-  - Data
-  - MISC
-  - Contract
+  figure: misc.png
+  width: 1016
+  height: 512
+  figure_number: 1
   description: MISC explores flexible data management for private smart contracts.
 - tag: S&P
   title: 'COTTONTAIL: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation'
@@ -33,10 +33,10 @@
   kind: Conference
   year: '2026'
   authors: Haoxin Tu, Seongmin Lee, Yuxian Li, Peng Chen, Lingxiao Jiang, Marcel Böhme
-  labels:
-  - LLM
-  - Paths
-  - Tests
+  figure: cottontail.png
+  width: 2016
+  height: 520
+  figure_number: 3
   description: COTTONTAIL combines language models and concolic execution to generate highly structured test inputs.
 - title: 'Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design.'
   venue: Australasian Conference on Information Security and Privacy
@@ -47,10 +47,6 @@
   kind: Conference
   year: '2026'
   authors: Pengfei Wu⁺, Yuxian Li⁺, Lisha Yao, Xiaoguo Li, Guomin Yang, Tao Xiang, Robert H. Deng
-  labels:
-  - Client
-  - Cloud
-  - Storage
   description: A case study of cloud storage security informs a universally composable design.
 - title: An Efficient Security-Enhanced Accountable Access Control for Named Data Networking
   url: https://doi.org/10.1007/978-3-032-07901-5_18
@@ -61,10 +57,6 @@
   kind: Conference
   year: '2025'
   authors: Jianfei Sun, Yuxian Li*, Xuehuan Yang, Guomin Yang, Robert H. Deng
-  labels:
-  - Name
-  - Policy
-  - Content
   description: This study examines how to enforce access policies and accountability in named data networking.
 - title: 'IvyAPC: Auditable Generalized Payment Channels'
   url: https://doi.org/10.1007/978-3-032-07024-1_3
@@ -75,10 +67,10 @@
   kind: Conference
   year: '2025'
   authors: Ming Li, Yuxian Li*, Jian Weng, Yingjiu Li, Jiasi Weng, Junzuo Lai, Robert H. Deng
-  labels:
-  - Channel
-  - Audit
-  - Payment
+  figure: ivyapc.png
+  width: 1272
+  height: 488
+  figure_number: 1
   description: IvyAPC brings auditability to generalized payment channels.
 - title: 'AuditPCH: Auditable Payment Channel Hub With Privacy Protection'
   url: https://ieeexplore.ieee.org/abstract/document/10793449/
@@ -88,10 +80,10 @@
   kind: Journal
   year: '2025'
   authors: Yuxian Li, Jian Weng, Junzuo Lai, Yingjiu Li, Jianfei Sun, Jiahe Wu, Ming Li, Pengfei Wu, Robert H. Deng
-  labels:
-  - User
-  - Hub
-  - Audit
+  figure: auditpch.png
+  width: 968
+  height: 456
+  figure_number: 1
   description: AuditPCH explores how payment channel hubs can support audits while protecting user privacy.
 - title: 'PRI: PCH-based privacy-preserving with reusability and interoperability for enhancing blockchain scalability'
   url: https://www.sciencedirect.com/science/article/abs/pii/S0743731523000916
@@ -101,10 +93,10 @@
   kind: Journal
   year: '2023'
   authors: Yuxian Li, Jian Weng, Wei Wu, Ming Li, Yingjiu Li, Haoxin Tu, Yongdong Wu, Robert H. Deng
-  labels:
-  - Channel
-  - Hub
-  - Reuse
+  figure: pri.png
+  width: 1048
+  height: 592
+  figure_number: 1
   description: PRI studies how payment channel hubs can support reuse and interoperability while preserving privacy.
 - title: 'ZeroCross: A sidechain-based privacy-preserving Cross-chain solution for Monero'
   url: https://www.sciencedirect.com/science/article/abs/pii/S0743731522001733
@@ -114,10 +106,10 @@
   kind: Journal
   year: '2022'
   authors: Yuxian Li, Jian Weng, Ming Li, Wei Wu, Jiasi Weng, Jia-Nan Liu, Shun Hu
-  labels:
-  - Monero
-  - Sidechain
-  - Chain
+  figure: zerocross.png
+  width: 1584
+  height: 928
+  figure_number: 1
   description: ZeroCross uses a sidechain to support private cross-chain transactions for Monero.
 - tag: TVT
   title: Decentralized Anonymous Authentication With Fair Billing for Space-Ground Integrated Networks
@@ -126,8 +118,4 @@
   kind: Journal
   year: '2021'
   authors: Xiang Liu, Anjia Yang, Cheng Huang, Yuxian Li, Tao Li, Ming Li
-  labels:
-  - Satellite
-  - Identity
-  - Billing
   description: This work pairs anonymous authentication with fair billing across space and ground networks.

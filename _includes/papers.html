@@ -11,22 +11,12 @@
   </div>
   {% for paper in site.data.papers %}
   <article data-kind="{{ paper.kind }}">
-    <div class="preview">
-      <svg viewBox="0 0 200 124" aria-hidden="true">
-        <path d="M42 85 100 29 158 85Z" stroke="currentColor" stroke-dasharray="3 3" fill="none"/>
-        <circle cx="100" cy="52" r="39" fill="currentColor" opacity=".07"/>
-        <g fill="#fff" stroke="currentColor">
-          <rect x="62" y="14" width="76" height="30" rx="8"/>
-          <rect x="6" y="71" width="72" height="30" rx="8"/>
-          <rect x="122" y="71" width="72" height="30" rx="8"/>
-        </g>
-        <g fill="currentColor" text-anchor="middle" font-size="12" font-weight="600">
-          <text x="42" y="90">{{ paper.labels[0] }}</text>
-          <text x="100" y="33">{{ paper.labels[1] }}</text>
-          <text x="158" y="90">{{ paper.labels[2] }}</text>
-        </g>
-      </svg>
-    </div>
+    {% if paper.figure %}
+    <a class="preview" href="{{ site.baseurl }}/images/papers/{{ paper.figure }}" aria-label="Enlarge figure {{ paper.figure_number }} from {{ paper.title | escape }}">
+      <img loading="lazy" width="{{ paper.width }}" height="{{ paper.height }}" src="{{ site.baseurl }}/images/papers/{{ paper.figure }}" alt="Figure {{ paper.figure_number }} from {{ paper.title | escape }}">
+      <span>Fig. {{ paper.figure_number }} ⤢</span>
+    </a>
+    {% endif %}
     <div>
       <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a> <span class="venue" title="{{ paper.venue | escape }}">{{ paper.tag | escape }} {{ paper.year }}</span></h3>
       <div class="authors">{{ paper.authors | escape | replace: 'Yuxian Li', '<strong>Yuxian Li</strong>' }}</div>
@@ -40,6 +30,10 @@
     </div>
   </article>
   {% endfor %}
+  <dialog id="figure-view" aria-label="Paper figure">
+    <form method="dialog"><button aria-label="Close figure" autofocus>×</button></form>
+    <img alt="">
+  </dialog>
   <small>Venue rankings from <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/">CCF</a> and <a href="https://portal.core.edu.au/conf-ranks/">ICORE 2026</a> (conferences only). Only verified ranks are shown.</small>
   {% if page.url == '/' %}<p><a href="{{ site.baseurl }}/publications/">Publications page ↗</a></p>{% endif %}
 </section>
