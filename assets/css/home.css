@@ -173,6 +173,10 @@ article {
 }
 article:hover { border-color: var(--muted); }
 article > div:only-child { grid-column: 1 / -1; }
+.topic-art { align-self: start; background: #f2f7fc; border-radius: 14px; padding: 8px 2px; color: #295989; }
+article:nth-of-type(3n+2) .topic-art { background: #edf8f5; color: #167368; }
+article:nth-of-type(3n) .topic-art { background: #f6f3ff; color: #6956a0; }
+.topic-art svg { display: block; width: 100%; stroke: none; }
 .preview {
   align-self: start;
   display: block;
@@ -204,6 +208,7 @@ details { margin-top: 9px; }
 summary { cursor: pointer; font-size: 13px; color: var(--accent); }
 @media (max-width: 650px) {
   article { display: block; padding: 16px; }
+  .topic-art { width: 128px; margin: 0 auto 14px; }
   .preview { width: min(88%, 290px); margin: 0 auto 14px; }
   #filters button { font-size: 12px; padding: 7px 2vw; }
   .legend { font-size: 12px; }

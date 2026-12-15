@@ -41,6 +41,7 @@
 - title: 'Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design.'
   venue: Australasian Conference on Information Security and Privacy
   tag: ACISP
+  labels: [Client, Cloud, Storage]
   url: https://doi.org/10.1007/978-981-92-3015-0_23
   ccf: C
   core: Australasian B
@@ -52,6 +53,7 @@
   url: https://doi.org/10.1007/978-3-032-07901-5_18
   venue: European Symposium on Research in Computer Security
   tag: ESORICS
+  labels: [Name, Policy, Content]
   ccf: B
   core: A
   kind: Conference
@@ -112,6 +114,7 @@
   figure_number: 1
   description: ZeroCross uses a sidechain to support private cross-chain transactions for Monero.
 - tag: TVT
+  labels: [Satellite, Identity, Billing]
   title: Decentralized Anonymous Authentication With Fair Billing for Space-Ground Integrated Networks
   venue: IEEE Transactions on Vehicular Technology
   url: https://doi.org/10.1109/TVT.2021.3091775
