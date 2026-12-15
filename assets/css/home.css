@@ -91,16 +91,10 @@ nav [aria-current], #filters [aria-pressed=true] { background: #d0f454; color: #
 aside { text-align: center; font-size: 14px; }
 .portrait { position: relative; margin-bottom: 14px; }
 .portrait img { display: block; width: 100%; height: auto; border-radius: 22px; aspect-ratio: 1; object-fit: cover; }
-.contact {
-  position: absolute;
-  inset: auto 5% 5%;
-  background: #123a2366;
-  border-color: #ffffff80;
-  box-shadow: inset 0 1px 6px #ffffff40;
-}
-.contact a { display: grid; place-items: center; color: white; width: 20%; height: 35px; text-decoration: none; border-radius: 40px; }
+.contact { max-width: 214px; margin: 12px auto 0; background: var(--soft); }
+.contact a { display: grid; place-items: center; color: var(--accent); width: 20%; height: 35px; text-decoration: none; border-radius: 40px; }
 .contact b { font: bold 18px Arial, sans-serif; }
-.contact a:hover { background: #ffffff36; }
+.contact a:hover { background: #d0f454; color: #153c23; }
 .location { color: var(--muted); margin-top: 6px; }
 h1, h2, h3, strong { color: var(--ink); }
 h1, h2 { margin: 0; letter-spacing: -.05em; font-weight: 550; line-height: 1.25; }
@@ -131,8 +125,7 @@ footer span { margin-right: auto; }
   #theme svg { width: 16px; }
   #about { display: block; margin-top: 12px; }
   aside { width: 204px; margin: 0 auto 22px; }
-  .contact { inset-inline: 3%; padding: 3px; }
-  .location { display: none; }
+  .contact { padding: 3px; }
   h1 { font-size: 34px; }
   #about h1, .cv h1 { text-align: center; }
   h2, #research h1 { font-size: 26px; }
