@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% include seo.html %}
   <link rel="icon" href="{{ site.baseurl }}/images/favicon.ico">
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/home.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/home.css?v={{ site.time | date: "%s" }}">
 </head>
 <body>
   <canvas id="court" aria-hidden="true"></canvas>
@@ -21,7 +21,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg>
     </button>
   </header>
-  <script defer src="{{ site.baseurl }}/assets/js/home.js"></script>
+  <script defer src="{{ site.baseurl }}/assets/js/home.js?v={{ site.time | date: "%s" }}"></script>
   <main>{{ content }}</main>
   <footer>
     <button id="motion" hidden>Pause tennis</button>
