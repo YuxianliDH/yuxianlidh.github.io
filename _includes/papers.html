@@ -31,7 +31,7 @@
       <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a> <span class="venue" title="{{ paper.venue | escape }}">{{ paper.tag | escape }} {{ paper.year }}</span></h3>
       <div class="authors">{{ paper.authors | escape | replace: 'Yuxian Li', '<strong>Yuxian Li</strong>' }}</div>
       <div class="resources">
-        <a href="{{ paper.url | escape }}">{{ paper.link }} ↗</a>
+        <a href="{{ paper.url | escape }}">Paper ↗</a>
         {% if paper.ccf %}<span>CCF {{ paper.ccf }}</span>{% endif %}
         {% if paper.core %}<span>CORE {{ paper.core }}</span>{% endif %}
       </div>

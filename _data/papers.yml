@@ -11,9 +11,8 @@
   - TEE
   - Audit
   description: Trusted execution environments help reconcile private contract execution with regulatory oversight.
-  link: Paper
 - title: 'MISC: Flexible Data Management for Private Smart Contract'
-  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11553458
+  url: https://ieeexplore.ieee.org/document/11553458/
   venue: IEEE Transactions on Dependable and Secure Computing
   tag: TDSC
   ccf: A
@@ -25,11 +24,10 @@
   - MISC
   - Contract
   description: MISC explores flexible data management for private smart contracts.
-  link: Paper
 - tag: S&P
   title: 'COTTONTAIL: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation'
   venue: IEEE Symposium on Security and Privacy
-  url: https://mboehme.github.io/paper/SP26-cottontail.pdf
+  url: https://doi.org/10.1109/SP63933.2026.00110
   ccf: A
   core: A*
   kind: Conference
@@ -40,11 +38,10 @@
   - Paths
   - Tests
   description: COTTONTAIL combines language models and concolic execution to generate highly structured test inputs.
-  link: PDF
 - title: 'Understanding the Security of Cloud Storage Services: A Case Study and UC-Secure Design.'
   venue: Australasian Conference on Information Security and Privacy
   tag: ACISP
-  url: https://dblp.dagstuhl.de/rec/conf/acisp/WuLYLYXD26.html
+  url: https://doi.org/10.1007/978-981-92-3015-0_23
   ccf: C
   core: Australasian B
   kind: Conference
@@ -55,9 +52,8 @@
   - Cloud
   - Storage
   description: A case study of cloud storage security informs a universally composable design.
-  link: DBLP
 - title: An Efficient Security-Enhanced Accountable Access Control for Named Data Networking
-  url: https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=11487&context=sis_research
+  url: https://doi.org/10.1007/978-3-032-07901-5_18
   venue: European Symposium on Research in Computer Security
   tag: ESORICS
   ccf: B
@@ -70,9 +66,8 @@
   - Policy
   - Content
   description: This study examines how to enforce access policies and accountability in named data networking.
-  link: Paper
 - title: 'IvyAPC: Auditable Generalized Payment Channels'
-  url: https://fc25.ifca.ai/preproceedings/277.pdf
+  url: https://doi.org/10.1007/978-3-032-07024-1_3
   venue: Financial Cryptography and Data Security
   tag: FC
   ccf: C
@@ -85,7 +80,6 @@
   - Audit
   - Payment
   description: IvyAPC brings auditability to generalized payment channels.
-  link: PDF
 - title: 'AuditPCH: Auditable Payment Channel Hub With Privacy Protection'
   url: https://ieeexplore.ieee.org/abstract/document/10793449/
   venue: IEEE Transactions on Information Forensics and Security
@@ -99,7 +93,6 @@
   - Hub
   - Audit
   description: AuditPCH explores how payment channel hubs can support audits while protecting user privacy.
-  link: Paper
 - title: 'PRI: PCH-based privacy-preserving with reusability and interoperability for enhancing blockchain scalability'
   url: https://www.sciencedirect.com/science/article/abs/pii/S0743731523000916
   venue: Journal of Parallel and Distributed Computing
@@ -113,7 +106,6 @@
   - Hub
   - Reuse
   description: PRI studies how payment channel hubs can support reuse and interoperability while preserving privacy.
-  link: Paper
 - title: 'ZeroCross: A sidechain-based privacy-preserving Cross-chain solution for Monero'
   url: https://www.sciencedirect.com/science/article/abs/pii/S0743731522001733
   venue: Journal of Parallel and Distributed Computing
@@ -127,7 +119,6 @@
   - Sidechain
   - Chain
   description: ZeroCross uses a sidechain to support private cross-chain transactions for Monero.
-  link: Paper
 - tag: TVT
   title: Decentralized Anonymous Authentication With Fair Billing for Space-Ground Integrated Networks
   venue: IEEE Transactions on Vehicular Technology
@@ -140,4 +131,3 @@
   - Identity
   - Billing
   description: This work pairs anonymous authentication with fair billing across space and ground networks.
-  link: Paper
