@@ -1,0 +1,72 @@
+---
+layout: home
+permalink: /
+title: "About Me"
+excerpt: "Yuxian Li is a Research Fellow at Singapore Management University working on blockchain security, privacy and data governance."
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section id="about">
+  <aside>
+    <div class="portrait">
+      <img src="{{ site.baseurl }}/images/{{ site.author.avatar }}" alt="Yuxian Li" width="248" height="248">
+      <div class="contact">
+        <a href="mailto:{{ site.author.email }}" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+        <a href="{{ site.baseurl }}/cv/" aria-label="CV" title="CV"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 13h6M9 17h6"/></svg></a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" aria-label="LinkedIn" title="LinkedIn"><b>in</b></a>
+        <a href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6M22 10v7"/></svg></a>
+        <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M8 21v-3c-4 1-4-2-6-2m14 5v-4q0-1-1-2c6-1 8-6 5-10l-.2-3-4 1.6a12 12 0 0 0-7.6 0L4 2l.2 3C1 9 3 14 9 15q-1 1-1 2"/></svg></a>
+      </div>
+    </div>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    <div class="location">Singapore</div>
+  </aside>
+  <div>
+    <h1>{{ site.name }} <span lang="zh">李宇娴</span></h1>
+    <p>I’m a Research Fellow in Blockchain Application and Security at <a href="https://www.smu.edu.sg/">Singapore Management University</a>. I work with Prof. <a href="https://faculty.smu.edu.sg/profile/yang-guomin-6571">Guomin Yang</a> and Prof. <a href="https://faculty.smu.edu.sg/profile/robert-h-deng-891">Robert Deng</a> at the School of Computing and Information Systems.</p>
+    <p>I study how to make public blockchains like Ethereum more scalable, private and secure. I use trusted hardware and cryptography to explore how payment channels, decentralized identities and anonymous credentials can be audited without revealing sensitive data.</p>
+    <p>I received my Ph.D. from Jinan University in December 2023, supervised by Prof. <a href="https://scholar.google.com/citations?user=7xRkSZAAAAAJ&amp;hl=zh-CN">Jian Weng</a>.</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="heading">
+    <h2>News</h2>
+    <button id="expand" aria-controls="updates" aria-expanded="false" hidden>All news</button>
+  </div>
+  <ol id="updates">
+    {% for item in site.data.news %}
+    <li>
+      <span class="date">{{ item.date }}</span>
+      <div>{% if item.summary %}{{ item.summary }} <strong>{{ item.tag }}</strong>.{% else %}{{ item.title }}{% endif %}</div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section id="research">
+  <div class="heading">
+    <h2>Publications</h2>
+    <a href="{{ site.baseurl }}/publications/">Full list ↗</a>
+  </div>
+  <div id="filters" hidden>
+    <button aria-pressed="true">All</button>
+    <button aria-pressed="false">Journal</button>
+    <button aria-pressed="false">Conference</button>
+  </div>
+  {% for item in site.data.news %}
+  {% if item.venue %}
+  <article data-kind="{% if item.venue contains 'Presented' %}Conference{% else %}Journal{% endif %}">
+    <span>{{ item.tag }}</span>
+    <div>
+      <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+      <small>{{ item.venue }} · {{ item.date }}</small>
+    </div>
+  </article>
+  {% endif %}
+  {% endfor %}
+</section>
+
+<blockquote lang="fr">Le vent se lève !… Il faut tenter de vivre ! <cite>— Paul Valéry</cite></blockquote>
